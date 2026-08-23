@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Northstar Sales Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand"><span class="brand-mark">N</span><span>northstar</span></div>
+        <div class="workspace-label">WORKSPACE</div>
+        <nav>
+          <a class="nav-item active" href="#overview"><span>◈</span> Overview</a>
+          <a class="nav-item" href="#products"><span>▦</span> Products</a>
+          <a class="nav-item" href="#regions"><span>⌖</span> Regions</a>
+          <a class="nav-item" href="#recommendations"><span>✦</span> Actions</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="data-status"><span class="status-dot"></span><div><strong>Data synced</strong><small>Today, 08:42 AM</small></div></div>
+          <button class="user-chip" type="button"><span class="avatar">AM</span><span>Alex Morgan</span><span class="chevron">⌄</span></button>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="breadcrumb"><span>Workspace</span><b>/</b><strong>Sales intelligence</strong></div>
+          <div class="header-actions"><button class="icon-button" aria-label="Search">⌕</button><button class="export-button" id="exportBtn"><span>↓</span> Export report</button></div>
+        </header>
+
+        <section class="page-intro" id="overview">
+          <div><p class="eyebrow">Q4 PERFORMANCE REVIEW · FY 2024</p><h1>Sales intelligence</h1><p class="intro-copy">A clear view of what is driving growth, where momentum is building, and what to do next.</p></div>
+          <div class="filters"><label><span>Period</span><select id="periodFilter"><option value="q4">Oct – Dec 2024</option><option value="q3">Jul – Sep 2024</option><option value="year">FY 2024</option></select></label><label><span>Region</span><select id="regionFilter"><option value="all">All regions</option><option value="north">North</option><option value="south">South</option><option value="west">West</option><option value="east">East</option></select></label></div>
+        </section>
+
+        <section class="kpi-grid" aria-label="Key performance indicators">
+          <article class="kpi-card primary"><div class="kpi-top"><span>Total revenue</span><span class="trend-icon">↗</span></div><strong id="revenueValue">$1.84M</strong><div class="kpi-meta"><span class="positive">+18.6%</span><span>vs previous period</span></div><div class="sparkline"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>Orders</span><span class="mini-icon">↗</span></div><strong id="ordersValue">8,426</strong><div class="kpi-meta"><span class="positive">+12.4%</span><span>vs previous period</span></div><div class="mini-bar"><i style="height:35%"></i><i style="height:52%"></i><i style="height:43%"></i><i style="height:68%"></i><i style="height:58%"></i><i style="height:84%"></i><i style="height:72%"></i></div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>Average order value</span><span class="mini-icon">↗</span></div><strong id="aovValue">$218.40</strong><div class="kpi-meta"><span class="positive">+5.1%</span><span>vs previous period</span></div><div class="mini-bar warm"><i style="height:48%"></i><i style="height:43%"></i><i style="height:61%"></i><i style="height:55%"></i><i style="height:72%"></i><i style="height:68%"></i><i style="height:86%"></i></div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>Gross margin</span><span class="mini-icon">↗</span></div><strong>42.8%</strong><div class="kpi-meta"><span class="positive">+2.3 pts</span><span>vs previous period</span></div><div class="mini-bar green"><i style="height:36%"></i><i style="height:45%"></i><i style="height:48%"></i><i style="height:55%"></i><i style="height:52%"></i><i style="height:69%"></i><i style="height:78%"></i></div></article>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="panel trend-panel"><div class="panel-heading"><div><p class="eyebrow">REVENUE TREND</p><h2>Momentum is accelerating</h2></div><div class="legend"><span><i class="legend-dot actual"></i>Actual</span><span><i class="legend-dot forecast"></i>Forecast</span></div></div><div class="chart-wrap"><div class="y-axis"><span>$800k</span><span>$600k</span><span>$400k</span><span>$200k</span><span>$0</span></div><svg class="line-chart" viewBox="0 0 720 250" preserveAspectRatio="none" aria-label="Revenue trend chart"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e85d3f" stop-opacity=".24"/><stop offset="1" stop-color="#e85d3f" stop-opacity="0"/></linearGradient></defs><g class="grid-lines"><line x1="0" y1="20" x2="720" y2="20"/><line x1="0" y1="72" x2="720" y2="72"/><line x1="0" y1="124" x2="720" y2="124"/><line x1="0" y1="176" x2="720" y2="176"/><line x1="0" y1="228" x2="720" y2="228"/></g><path class="area" d="M0 188 C65 176 88 180 125 166 S190 154 235 157 S295 128 345 135 S410 116 455 120 S520 70 565 92 S625 54 680 62 S705 40 720 42 L720 228 L0 228Z"/><path class="line" d="M0 188 C65 176 88 180 125 166 S190 154 235 157 S295 128 345 135 S410 116 455 120 S520 70 565 92 S625 54 680 62 S705 40 720 42"/><circle cx="720" cy="42" r="5" class="last-point"/></svg><div class="x-axis"><span>Oct 01</span><span>Oct 15</span><span>Nov 01</span><span>Nov 15</span><span>Dec 01</span><span>Dec 15</span><span>Dec 31</span></div></div><div class="chart-callout"><span class="callout-line"></span><strong>+18.6%</strong><span>Growth has outpaced the 12% quarterly target for six consecutive weeks.</span></div></article>
+          <article class="panel category-panel" id="products"><div class="panel-heading"><div><p class="eyebrow">REVENUE MIX</p><h2>Category performance</h2></div><button class="more-button" aria-label="More options">•••</button></div><div class="donut-row"><div class="donut"><div class="donut-center"><strong>100%</strong><span>mix</span></div></div><div class="category-list"><div><span class="cat-label"><i class="swatch coral"></i>Technology</span><strong>38.4%</strong></div><div><span class="cat-label"><i class="swatch navy"></i>Office supplies</span><strong>27.8%</strong></div><div><span class="cat-label"><i class="swatch gold"></i>Furniture</span><strong>19.6%</strong></div><div><span class="cat-label"><i class="swatch mint"></i>Services</span><strong>14.2%</strong></div></div></div><div class="category-insight"><span>✦</span><p><strong>Technology leads the mix</strong> with $706k in revenue, up 24% quarter-over-quarter.</p></div></article>
+        </section>
+
+        <section class="dashboard-grid lower-grid"><article class="panel products-panel"><div class="panel-heading"><div><p class="eyebrow">TOP SELLERS</p><h2>Products driving the quarter</h2></div><button class="text-button">View all products <span>→</span></button></div><table><thead><tr><th>Product</th><th>Category</th><th>Revenue</th><th>Change</th></tr></thead><tbody><tr><td><span class="product-code">01</span><strong>ProBook X1 Laptop</strong></td><td><span class="table-tag tech">Technology</span></td><td>$184,260</td><td class="positive">+32.4%</td></tr><tr><td><span class="product-code">02</span><strong>ErgoFlex Chair</strong></td><td><span class="table-tag furniture">Furniture</span></td><td>$126,840</td><td class="positive">+18.9%</td></tr><tr><td><span class="product-code">03</span><strong>Connect Hub Pro</strong></td><td><span class="table-tag tech">Technology</span></td><td>$98,410</td><td class="positive">+14.2%</td></tr><tr><td><span class="product-code">04</span><strong>DeskMate Standing Desk</strong></td><td><span class="table-tag furniture">Furniture</span></td><td>$87,320</td><td class="negative">−3.8%</td></tr></tbody></table></article><article class="panel region-panel" id="regions"><div class="panel-heading"><div><p class="eyebrow">REGIONAL PULSE</p><h2>Where growth is happening</h2></div><span class="period-note">Q4 2024</span></div><div class="region-list"><div class="region-row"><span class="region-name">North <small>34% of total</small></span><div class="progress"><i style="width:82%"></i></div><strong>$624k</strong><span class="positive">+26%</span></div><div class="region-row"><span class="region-name">West <small>28% of total</small></span><div class="progress"><i style="width:68%"></i></div><strong>$516k</strong><span class="positive">+18%</span></div><div class="region-row"><span class="region-name">South <small>22% of total</small></span><div class="progress"><i style="width:54%"></i></div><strong>$408k</strong><span class="positive">+12%</span></div><div class="region-row"><span class="region-name">East <small>16% of total</small></span><div class="progress"><i style="width:39%"></i></div><strong>$292k</strong><span class="negative">−2%</span></div></div></article></section>
+
+        <section class="recommendations" id="recommendations"><div class="recommendation-heading"><div><p class="eyebrow">DECISION SUPPORT</p><h2>Three moves for next quarter</h2></div><span class="recommendation-status">● Ready to action</span></div><div class="recommendation-grid"><div class="recommendation"><span class="rec-number">01</span><div><h3>Scale the North playbook</h3><p>North is growing 2× faster than the company average. Replicate its bundle strategy in East and South.</p></div><span class="rec-arrow">↗</span></div><div class="recommendation"><span class="rec-number">02</span><div><h3>Protect technology inventory</h3><p>Technology contributes 38% of mix and is accelerating. Increase ProBook X1 safety stock before January.</p></div><span class="rec-arrow">↗</span></div><div class="recommendation"><span class="rec-number">03</span><div><h3>Reposition standing desks</h3><p>DeskMate is the only top seller in decline. Test a workspace bundle to restore conversion.</p></div><span class="rec-arrow">↗</span></div></div></section>
+        <footer><span>Northstar Sales Intelligence · Prepared for leadership review</span><span>Source: CRM + order data · Refreshed Dec 31, 2024</span></footer>
+      </main>
+    </div>
+    <div class="toast" id="toast">Report export prepared</div>
+    <script src="app.js"></script>
+  </body>
+</html>
